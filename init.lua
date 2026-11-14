@@ -230,6 +230,7 @@ require("lazy").setup({
         { "<leader>g", group = "[G]it" },
         { "<leader>h", group = "Git [H]unk", mode = { "n", "v" } },
         { "<leader>n", group = "[N]eogen" },
+        { "<leader>y", group = "[Y]azi" },
       },
     },
   },
@@ -864,6 +865,10 @@ require("lazy").setup({
       vim.g.loaded_netrwPlugin = 1
       vim.g.loaded_netrw = 1
     end,
+    keys = {
+      { "<leader>yc", function() require("yazi").yazi() end,                     desc = "Open [Y]azi at [C]urrent file" },
+      { "<leader>yw", function() require("yazi").yazi({ args = { "cwd" } }) end, desc = "Open [Y]azi at current [W]orking directory" },
+    },
   },
 })
 
