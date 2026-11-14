@@ -497,6 +497,13 @@ require("lazy").setup({
 
       -- Enable the following language servers
       local servers = {
+        arduino_language_server = {
+          cmd = {
+            "arduino-language-server",
+            "-cli-config",
+            vim.fn.stdpath("config") .. "arduino-cli.yaml",
+          },
+        },
         clangd = {},
         pyrefly = { typeCheckingMode = "default" },
         ruff = {},
