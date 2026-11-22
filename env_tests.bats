@@ -1,4 +1,5 @@
 #!/bin/bats
+# bats file_tags=nvim
 
 load "/usr/lib/bats/bats-support/load"
 load "/usr/lib/bats/bats-assert/load"
@@ -26,6 +27,7 @@ load "/usr/lib/bats/bats-file/load"
 	command -v bun
 }
 
+# bats test_tags=integration
 @test "LTeX n-grams model installed" {
 	assert_dir_exists ~/.local/share/ngrams/en
 }
