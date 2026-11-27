@@ -506,6 +506,7 @@ require("lazy").setup({
           },
         },
         clangd = {},
+        gh_actions_ls = {},
         pyrefly = { typeCheckingMode = "default" },
         ruff = {},
         ltex_plus = {
